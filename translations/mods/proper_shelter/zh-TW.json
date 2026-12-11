@@ -1,0 +1,83 @@
+{
+	"data": {
+		"gm": {
+			"campaigns": {
+				"encounters": {
+					"daily_report_encounter": {
+						"proper_shelter_label": "庇護所 "
+					}
+				},
+				"amberstone": {
+					"arcs": {
+						"trigger": {
+							"discovery": {
+								"encounters": {
+									"fail_shelter_test": {
+										"dialog_tree_info": {
+											"dialog_nodes": {
+												"msg1": {
+													"bulletin_title": "他們改變心意了！",
+													"dialog_title": "兔族移民離開了……",
+													"bulletin_message": {
+														"00": "遺憾的是，我們城鎮目前的庇護所配置無法滿足接納新居民的條件。請務必確保為所有現有居民及潛在新成員準備足夠的床鋪，並滿足我們這類規模城鎮應有的其他要求！"
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"orc_war": {
+					"arcs": {
+						"trigger": {
+							"old_khan": {
+								"encounters": {
+									"fail_shelter_test": {
+										"dialog_tree_info": {
+											"dialog_nodes": {
+												"msg1": {
+													"bulletin_title": "他們改變心意了！",
+													"dialog_title": "獸人移民離開了……",
+													"bulletin_message": {
+														"00": "遺憾的是，我們城鎮目前的庇護所配置無法滿足接納新居民的條件。請務必確保為所有現有居民及潛在新成員準備足夠的床鋪，並滿足我們這類規模城鎮應有的其他要求！"
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"ui": {
+		"game": {
+			"bulletin": {
+				"immigration_report": {
+					"tooltips": {
+						"proper_shelter": "爐民需要床鋪，且必須受到妥善遮蔽以抵禦日曬雨淋。",
+						"proper_shelter_t1": "城鎮等級 1：爐民需要任意種類的床鋪，且必須受到妥善遮蔽以抵禦日曬雨淋。",
+						"proper_shelter_t2": "城鎮等級 2：爐民需要品質良好的床鋪，且必須受到妥善遮蔽以抵禦日曬雨淋。",
+						"proper_shelter_t3": "城鎮等級 3：爐民需要品質良好的床鋪、必須受到妥善遮蔽以抵禦日曬雨淋，且床鋪所在位置必須經過妥善裝飾並擁有足夠的魅力值分數。"
+					}
+				}
+			}
+		},
+		"shell": {
+			"settings": {
+				"gameplayTab": {
+					"use_advanced_setting": "進階模式",
+					"use_advanced_setting_description": "提供稍具挑戰性的遊戲體驗。啟用「進階模式」後，將城鎮升級至等級 2（爐火升級）與等級 3（神龕升級）將會解鎖更多庇護所的合格條件。<br><span class='warn'>等級 2</span> 城鎮需要為居民提供品質良好的床鋪（舒適等級或以上）；茅草床將不再夠用！<br><span class='warn'>等級 3</span> 城鎮要求每張床鋪周圍具備一定的魅力值，因此住宿空間必須經過裝飾並營造溫馨如家的氛圍！",
+					"advanced_setting_appeal": "進階模式：魅力值目標",
+					"advanced_setting_appeal_description": "若啟用「進階模式」，你可以自訂等級 3 城鎮在每日結算時，床鋪被視為合格庇護所所需的魅力值。<br><span class='warn'>注意：</span>此設定僅在啟用「進階模式」時生效。<br><i>（預設值：3）</i>"
+				}
+			}
+		}
+	}
+}

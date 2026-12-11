@@ -1,0 +1,32 @@
+{
+	"jobs": {
+		"mason": {
+			"recipes": {
+				"small_chimney": {
+					"recipe_name": "小型煙囪",
+					"description": "一個 1x1 的煙霧粒子發射器，用來模擬煙囪冒煙的效果。",
+					"flavor": "溫暖家園的象徵。"
+				},
+				"large_chimney": {
+					"recipe_name": "大型煙囪",
+					"description": "一個 2x2 的煙霧粒子發射器，用來模擬煙囪冒煙的效果。",
+					"flavor": "冒的煙比失火的烤肉架還大。"
+				}
+			}
+		}
+	},
+	"entities": {
+		"decoration": {
+			"small_chimney": {
+				"display_name": "小型煙囪",
+				"description": "一個 1x1 的煙霧粒子發射器，用來模擬煙囪冒煙的效果。",
+				"flavor": "溫暖家園的象徵。"
+			},
+			"large_chimney": {
+				"display_name": "大型煙囪",
+				"description": "一個 2x2 的煙霧粒子發射器，用來模擬煙囪冒煙的效果。",
+				"flavor": "冒的煙比失火的烤肉架還大。"
+			}
+		}
+	}
+}

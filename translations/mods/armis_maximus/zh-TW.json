@@ -6,24 +6,24 @@
 		"buffs": {
 			"blessed":{
 				"description": "受祝福的武器可以提高同情心",
-				"display_name": "加祝",
+				"display_name": "加祝"
 			},
 			"clip":{
 				"description": "緩速一名敵人",
-				"display_name": "夾夾",
+				"display_name": "夾夾"
 			},
 			"consecrated":{
 				"description": "受祝福的護甲可以提高同情心",
-				"display_name": "奉獻",
+				"display_name": "奉獻"
 			},
 			"mighty":{
 				"description": "強大的護甲",
-				"display_name": "威武",
+				"display_name": "威武"
 			},
 			"veteran":{
 				"description": "歷經無數戰役的護甲",
-				"display_name": "歷戰",
-			},
+				"display_name": "歷戰"
+			}
 		}
 	},
 	"entities": {

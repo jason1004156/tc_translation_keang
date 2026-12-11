@@ -129,6 +129,11 @@
 					"flavor": "你最好把牠掛出來，不然不會有人相信你釣上牠的"
 				}
 			},
+			"chum_bucket": {
+				"display_name": "魚餌桶",
+				"description": "裝滿可疑魚肉碎塊的桶子。",
+				"flavor": "用來吸引魚群——或者毀掉某人的一天。嗅覺敏感者請勿靠近。"
+			},
 			"dock": {
 				"display_name": "釣魚碼頭",
 				"description": "一個讓漁夫盡情釣魚的平台"
@@ -183,10 +188,18 @@
 					"flavor": "讓你的牆壁看起來不再單調！"
 				}
 			},
-			"magma":{
-				"display_name":"熔岩",
-				"description":"超級燙，發著紅光，半固體，千萬不要碰",
+			"magma": {
+				"display_name": "熔岩",
+				"description": "超級燙，發著紅光，半固體，千萬不要碰",
 				"recipe_description": "召喚一個巨大（3x3x3）的岩漿方塊。"
+			},
+			"volcano_smoke": {
+				"display_name": "煙霧源",
+				"description": "這個物件會源源不絕地冒出煙霧。"
+			},
+			"map": {
+				"display_name": "藏寶圖",
+				"description": "一張指向埋藏秘密的風化地圖"
 			},
 			"pearl_container": {
 				"display_name": "裝箱珍珠",
@@ -230,7 +243,7 @@
 				"recipe": {
 					"description": "一根長長的火把，用於戶外照明",
 					"flavor": "能夠點亮派對，驅趕臭蟲"
-                }
+				}
 			},
 			"totem": {
 				"display_name": "圖騰",
@@ -360,7 +373,7 @@
 				"display_name": "新鮮的熱帶魚"
 			}
 		},
-        "furniture":{
+		"furniture": {
 			"hammock": {
 				"display_name": "吊床",
 				"description": "睡個午覺吧！",
@@ -390,6 +403,11 @@
 			"crab_trap": {
 				"display_name": "捕蟹籠",
 				"description": "可以吸引並捕捉螃蟹"
+			},
+			"fishing_album": {
+				"display_name": "釣魚圖鑑",
+				"description": "記錄你最棒漁獲的收藏冊。用來追蹤、欣賞並炫耀你的釣魚戰績。",
+				"flavor": "使用此物品可開啟實體圖鑑，查看所有已記錄的漁獲。也能單純當作精緻的擺飾使用"
 			}
 		},
 		"humans": {
@@ -401,7 +419,7 @@
 				"description": "海洋就是他的家"
 			}
 		},
-		"landmark":{
+		"landmark": {
 			"summon_stone_block_sand": {
 				"display_name": "沙地地塊石",
 				"description": "召喚一塊 8x5x8 大小的沙地地形"
@@ -410,15 +428,15 @@
 				"display_name": "沙地覆地石",
 				"description": "生成一片 12x12 大小的沙地地形"
 			},
-			"summon_stone_crab_island":{
+			"summon_stone_crab_island": {
 				"display_name": "螃蟹島",
 				"description": "召喚一個都是螃蟹的熱帶小島"
 			},
-			"summon_stone_lake":{
+			"summon_stone_lake": {
 				"display_name": "熱帶湖泊",
 				"description": "召喚一個擁有熱帶植被的湖泊"
 			},
-			"summon_stone_volcano":{
+			"summon_stone_volcano": {
 				"display_name": "火山",
 				"description": "召喚出一座小火山"
 			}
@@ -431,6 +449,9 @@
 			"cocoling_spawner": {
 				"display_name": "遠古聖物",
 				"description": "愈古老，愈有價值"
+			},
+			"cursed_pirate": {
+				"display_name": "受詛咒的海盜"
 			},
 			"fake_container": {
 				"display_name": "神秘的箱子",
@@ -447,6 +468,10 @@
 			"oyster": {
 				"display_name": "牡蠣怪",
 				"description": "帶有硬殼的氣噗噗牡蠣"
+			},
+			"skull_alarm": {
+				"display_name": "可疑的骷髏頭",
+				"description": "也許別去碰它比較好"
 			}
 		},
 		"outfit": {
@@ -456,6 +481,10 @@
 			"hula": {
 				"display_name": "草裙",
 				"description": "草裙服裝準備好了，可以參加熱帶宴會了"
+			},
+			"tricorn_hat": {
+				"display_name": "三角帽",
+				"description": "出海的最佳選擇"
 			}
 		},
 		"plants": {
@@ -637,9 +666,9 @@
 					"description": "就快好了！你看它的葉苞！"
 				}
 			},
-			"stump":{
-				"display_name":"樹樁",
-				"description":"再也不是一棵樹了"
+			"stump": {
+				"display_name": "樹樁",
+				"description": "再也不是一棵樹了"
 			}
 		},
 		"weapons": {
@@ -658,11 +687,11 @@
 		}
 	},
 	"jobs": {
-		"archer":{
-			"archer_buffs":{
-				"fish_arrow":{
-					"display_name":"迷失自我",
-					"description":"被魚擊中臉喪失了勇氣"
+		"archer": {
+			"archer_buffs": {
+				"fish_arrow": {
+					"display_name": "迷失自我",
+					"description": "被魚擊中臉喪失了勇氣"
 				}
 			}
 		},
@@ -672,9 +701,13 @@
 			}
 		},
 		"fisher": {
+			"bobber": {
+				"display_name": "釣魚浮標",
+				"description": "它耐心地在水面浮沉……直到魚兒上鉤的那一刻！"
+			},
 			"field": {
-				"display_name":"垂釣區",
-				"description":"漁夫可以在這裡釣魚"
+				"display_name": "垂釣區",
+				"description": "漁夫可以在這裡釣魚"
 			},
 			"fisher_description": {
 				"display_name": "漁夫",
@@ -699,6 +732,10 @@
 				"level_5": {
 					"perk_name": "釣魚訣竅",
 					"perk_description": "現在漁夫每升一級，釣魚的時間都會縮點一點"
+				},
+				"level_6": {
+					"perk_name": "擬餌精通",
+					"perk_description": "漁夫現在可以切換不同種類的擬餌，以吸引特定的魚類。"
 				}
 			},
 			"fisher_bucket": {
@@ -802,18 +839,18 @@
 		},
 		"geomancer": {
 			"recipes": {
-				"categories":{
-					"archipelago_landmarks":"群島地標"
+				"categories": {
+					"archipelago_landmarks": "群島地標"
 				},
-				"summon_stone_crab_island_recipe":{
+				"summon_stone_crab_island_recipe": {
 					"recipe_name": "螃蟹島",
 					"description": "召喚一個都是螃蟹的熱帶小島"
 				},
-				"summon_stone_lake_recipe":{
+				"summon_stone_lake_recipe": {
 					"recipe_name": "熱帶湖泊",
 					"description": "召喚一個擁有熱帶植被的湖泊"
 				},
-				"summon_stone_volcano_recipe":{
+				"summon_stone_volcano_recipe": {
 					"recipe_name": "火山",
 					"description": "召喚出一座小火山"
 				}
@@ -823,8 +860,8 @@
 			"recipes": {
 				"palm_transmute_recipe": {
 					"recipe_name": "椰子樹種子",
-					"description":"想來點椰子汁嗎？先種點椰子吧！",
-					"flavor":""
+					"description": "想來點椰子汁嗎？先種點椰子吧！",
+					"flavor": ""
 				},
 				"papaya_transmute_recipe": {
 					"recipe_name": "木瓜種子 (x3)"
@@ -842,10 +879,10 @@
 		}
 	},
 	"ui": {
-		"data":{
-			"constants":{
-				"raw_fish_name":"新鮮的波波魚",
-				"raw_big_fish_name":"新鮮的巨齒魚"
+		"data": {
+			"constants": {
+				"raw_fish_name": "新鮮的波波魚",
+				"raw_big_fish_name": "新鮮的巨齒魚"
 			}
 		},
 		"game": {
@@ -868,25 +905,32 @@
 					}
 				}
 			},
-			"goblinpedia":{
-				"goblins":{
-					"jobs":{
-						"fisher":{
-							"menu_link":"漁夫",
-							"title":"漁夫",
-							"description1":"他們能調比自己還大的魚嗎？",
-							"topic1":{
-								"title":"描述:",
-								"desc1":"爐民轉職而成的工匠和食物的生產者"
+			"fisher_bulletin_dialog": {
+				"view_album": "查看圖鑑"
+			},
+			"fishing_album": {
+				"title": "釣魚圖鑑",
+				"empty": "圖鑑是空的。尚未登錄任何漁獲。"
+			},
+			"goblinpedia": {
+				"goblins": {
+					"jobs": {
+						"fisher": {
+							"menu_link": "漁夫",
+							"title": "漁夫",
+							"description1": "他們能調比自己還大的魚嗎？",
+							"topic1": {
+								"title": "描述:",
+								"desc1": "爐民轉職而成的工匠和食物的生產者"
 							},
-							"topic2":{
-								"title":"漁夫如何工作:",
-								"desc1":"放置一個碼頭或繪製一個區域，他們會在該區域釣魚。",
-								"desc2":"捕蟹籠必須放置在靠近水的地方。"
+							"topic2": {
+								"title": "漁夫如何工作:",
+								"desc1": "放置一個碼頭或繪製一個區域，他們會在該區域釣魚。",
+								"desc2": "捕蟹籠必須放置在靠近水的地方。"
 							},
-							"topic3":{
-								"title":"製作選單:",
-								"desc1":"可以製作簡單的裝飾品，料理漁獲，甚至是一些特別的物品。"
+							"topic3": {
+								"title": "製作選單:",
+								"desc1": "可以製作簡單的裝飾品，料理漁獲，甚至是一些特別的物品。"
 							}
 						}
 					}
@@ -903,13 +947,13 @@
 					}
 				},
 				"zone_menu": {
-						"items": {
-							"create_fish": {
-								"display_name": "釣魚點",
-								"description": "標記釣魚的地方",
-								"required_job_text": "需要至少一名漁夫",
-								"tip_title": "點選並拖曳以標記為釣魚點",
-								"tip_description": "該區域將被視為有效的釣魚點，漁夫可以在這裡釣魚。<br/><br/>點擊右鍵可以退出此模式"
+					"items": {
+						"create_fish": {
+							"display_name": "釣魚點",
+							"description": "標記釣魚的地方",
+							"required_job_text": "需要至少一名漁夫",
+							"tip_title": "點選並拖曳以標記為釣魚點",
+							"tip_description": "該區域將被視為有效的釣魚點，漁夫可以在這裡釣魚。<br/><br/>點擊右鍵可以退出此模式"
 						}
 					}
 				}
@@ -939,18 +983,18 @@
 				"random_location_names": {
 					"000": "冒納羅亞群島"
 				},
-				"seasons":{
-					"dry":{
-						"display_name":"乾季",
-						"description":"熱帶群島的乾季是個充滿陽光的季節，持續８個月。這個季節非常適合度假，雖然偶爾也會有強風和小雨。"
+				"seasons": {
+					"dry": {
+						"display_name": "乾季",
+						"description": "熱帶群島的乾季是個充滿陽光的季節，持續８個月。這個季節非常適合度假，雖然偶爾也會有強風和小雨。"
 					},
-					"hurricane":{
-						"display_name":"龍捲風季",
-						"description":"熱帶群島的龍捲風季是個危險的季節，只會持續１個月。狂風呼嘯，暴雨來襲是家常便飯。"
+					"hurricane": {
+						"display_name": "龍捲風季",
+						"description": "熱帶群島的龍捲風季是個危險的季節，只會持續１個月。狂風呼嘯，暴雨來襲是家常便飯。"
 					},
-					"wet":{
-						"display_name":"濕季",
-						"description":"熱帶群島的濕季是個充滿雨的季節，持續３個月。風雨是常態，很少有機會可以看到太陽。"
+					"wet": {
+						"display_name": "濕季",
+						"description": "熱帶群島的濕季是個充滿雨的季節，持續３個月。風雨是常態，很少有機會可以看到太陽。"
 					}
 				}
 			}
@@ -965,28 +1009,52 @@
 			}
 		},
 		"commands": {
-			"open_crate": {
-				"display_name": "打破箱子",
-				"description": "敲破它！"
-			},
-			"archer_arrows":{
+			"archer_arrows": {
 				"fish_arrows": {
 					"display_name": "鮮魚箭矢",
 					"description": "使用鮮魚箭矢，可以降低敵人的勇氣，點擊以切換其他箭矢"
 				}
+			},
+			"fishing_album": {
+				"display_name": "開啟釣魚圖鑑",
+				"description": "點擊閱讀"
+			},
+			"fishing_default": {
+				"display_name": "預設擬餌",
+				"description": "你值得信賴的經典輕量擬餌。<br><br><font size=+3 color='#0f0'>●</font> 較高機率釣到小型魚。<br><font size=+3 color='#dd0'>●</font> 較低機率釣到大型魚。<br><font size=+3 color='#f00'>●</font> 極低機率撈到當地資源。<br><font size=+3 color='#f00'>●</font> 極低機率撈到小飾品。"
+			},
+			"fishing_big_lure": {
+				"display_name": "大型擬餌",
+				"description": "更大更重的擬餌。<br><br><font size=+3 color='#422'>●</font> 無法釣到小型魚。<br><font size=+3 color='#0f0'>●</font> 較高機率釣到大型魚。<br><font size=+3 color='#f00'>●</font> 極低機率撈到當地資源。<br><font size=+3 color='#f00'>●</font> 極低機率撈到小飾品。"
+			},
+			"fishing_plant_lure": {
+				"display_name": "植物擬餌",
+				"description": "用來勾纏當地的天然資源。<br><br><font size=+3 color='#dd0'>●</font> 中等機率釣到小型魚。<br><font size=+3 color='#f00'>●</font> 較低機率釣到大型魚。<br><font size=+3 color='#0f0'>●</font> 較高機率撈到當地資源。<br><font size=+3 color='#f00'>●</font> 極低機率撈到小飾品。"
+			},
+			"fishing_trinket_lure": {
+				"display_name": "飾品擬餌",
+				"description": "容易勾住奇特的小物件。<br><br><font size=+3 color='#dd0'>●</font> 中等機率釣到小型魚。<br><font size=+3 color='#f00'>●</font> 較低機率釣到大型魚。<br><font size=+3 color='#f00'>●</font> 極低機率撈到當地資源。<br><font size=+3 color='#0f0'>●</font> 較高機率撈到小飾品。"
+			},
+			"open_crate": {
+				"display_name": "打破箱子",
+				"description": "敲破它！"
 			}
 		},
-		"fishing":{
-			"turtle_shield":{
-				"title":"漁夫獲得了一面龜殼盾！",
-				"message":"看起來是個步兵用的低階盾牌，隨時可以上陣"
+		"fishing": {
+			"golem_restocking": {
+				"title": "奇怪的蟲子雕像？",
+				"message": "它看起來隨時都會動起來。"
 			},
-			"nemo":{
-				"title":"找到一隻魚",
-				"message":"漁夫找到了一條迷路的小丑魚"
+			"turtle_shield": {
+				"title": "漁夫獲得了一面龜殼盾！",
+				"message": "看起來是個步兵用的低階盾牌，隨時可以上陣"
 			},
-			"dusty_tome":{
-				"message":"一本非常舊的書，對沙漠的子民來說很有價值，但是為什麼它還是乾的一直是個謎..."
+			"nemo": {
+				"title": "找到一隻魚",
+				"message": "漁夫找到了一條迷路的小丑魚"
+			},
+			"dusty_tome": {
+				"message": "一本非常舊的書，對沙漠的子民來說很有價值，但是為什麼它還是乾的一直是個謎..."
 			}
 		},
 		"monster_tuning": {
@@ -1019,7 +1087,6 @@
 							"message_oysters": "噢，還有這些牡蠣也很棒。漁夫可以從牠們那裡收穫珍珠，賣個好價錢。<br>傳言說有可能發現稀有的黑珍珠，不過我從來沒看過就是了。",
 							"message_broken_boats": "再看看這四周，或許你會看到某些運氣不好的沈船。<br>你可以從那些船上收集到不少好東西。",
 							"message_bye": "大概就這樣了吧。<br>之後我會再回來看看你們的。<br>現在我得乘著這陣風出航冒險了，好東西可不會憑空冒出來。<br>再會了，祝你好運！",
-
 							"na_message_start": "嘿，來自雪地的朋友們！你問我怎麼知道你們是從雪地來的？看看你們，全身都是雪地衣裝！<br>順帶一提，我是米蘭達，需要幫忙嗎？<br>我可以告訴你一些關於這片群島的一些小知識。",
 							"na_message_decline": "好吧，那你自己保重囉。<br>祝你好運，還有，換上輕便點的衣服吧！",
 							"na_message_bye": "大概就這樣了吧。<br>之後我會再回來看看你們的，希望到時候你們不會熱死在那套厚重的衣服裡！<br>現在我得乘著這陣風出航冒險了，好東西可不會憑空冒出來。<br>再會了，祝你好運！"
@@ -1032,7 +1099,6 @@
 							"title": "我的船上有太多陶土了！",
 							"message_start": "我跟瑞亞的商人做了些買賣，你知道他們的陶土有多便宜嗎？我實在禁不起誘惑，但是我真的買太多了！",
 							"message_convincing": "我沒有辦法帶著這麼重的船出航！你可以跟我買一些嗎？我猜你應該也會需要吧，畢竟這裡沒有太多的地方讓你挖...",
-
 							"rc_message_start": "我跟瑞亞的商人做了些交易。你已經知道那些陶土有多重要了，對吧？我沒有辦法拒絕，但是我現在真的有太多陶土了！"
 						},
 						"miranda_clay_shop": "米蘭達船長的陶土",
@@ -1114,8 +1180,8 @@
 						}
 					}
 				},
-				"mermaid":{
-					"trigger":{
+				"mermaid": {
+					"trigger": {
 						"mermaid_warning": {
 							"introduction": {
 								"bulletin_message": {
@@ -1163,7 +1229,38 @@
 							}
 						}
 					}
+				},
+				"trader": {
+					"arcs": {
+						"encounters": {
+							"tier_1_shops": {
+								"archipelago_shop_1": {
+									"name": "群島簡易物品商店",
+									"title": "一位帶著幾樣熱帶島嶼物品的商人抵達了"
+								}
+							},
+							"tier_2_shops": {
+								"archipelago_shop_2": {
+									"name": "群島物品商店",
+									"title": "一位帶著熱帶島嶼物品的商人抵達了"
+								}
+							},
+							"tier_3_shops": {
+								"archipelago_shop_3": {
+									"name": "群島全套物品商店",
+									"title": "一位帶著滿滿熱帶島嶼物品的商人抵達了"
+								}
+							}
+						}
+					}
 				}
+			}
+		},
+		"population": {
+			"atlanteans": {
+				"display_name": "亞特蘭提斯人",
+				"long_description": "亞特蘭提斯人浸淫於古老知識並深受海洋家園薰陶，是一群思想家、巧匠與神秘學者。他們深信，唯有以智慧與驚奇之心去探索，世界才最為美麗。",
+				"post_selection_description": "，一個失落的古老王國。"
 			}
 		},
 		"saved_objects": {

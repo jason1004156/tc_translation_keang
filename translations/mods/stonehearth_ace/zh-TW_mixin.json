@@ -1,9 +1,17 @@
 {
-   "mixins": "/stonehearth_ace/locales/locales_mixin.json",
+	"mixins": "/stonehearth_ace/locales/locales_mixin.json",
 	"ui": {
+		"game": {
+			"citizens": {
+				"workers_list_headers": {
+					"morale": "心情"
+				}
+			}
+		},
 		"shell": {
 			"loading_screen": {
-            "loading_map_flavor_text": {
+				"loading_map_flavor_text": {
+					"017": "正在編織網格曲線...",
 					"034": "conflicting with ACE...",
 					"035": "spinning poyos...",
 					"036": "milking moo-moos...",
@@ -24,20 +32,90 @@
 					"051": "herding wombats...",
 					"052": "cleaning workbenches...",
 					"053": "recharging moonbells...",
-               "054": "chilling frostsnaps...",
-               "055": "loading very slowly...",
-               "056": "taking a really long time...",
-					"057": "brewing adventure..."
-            },
-            "tips": {
-               "004": "You can farm certain crops like silkweed or cotton for a steady supply of thread fiber.",
-               "008": "The weaver can craft weather-specific clothing or new uniforms that increases the effectiveness of your workers.",
-               "010": "Shepherds will automatically find the first two animals to start a pasture.",                            
-               "017": "Don't want your hearthlings to leave town? The Engineer can make locks for doors.",
-               "020": "Trappers can set traps anywhere, but wilder areas with vegetation and no signs of civilization will always be better.",
-               "022": "Mining dirt will occasionally yield clay, stone, and rarities like bones.",
-               "024": "Need a starting food source? Look for fruit bushes or edible fungi and move them closer to you!",
-               "029": "Pasture animals will always go for pasture beds when the weather is bad for them. Place these under a roof to protect them!",
+					"054": "chilling frostsnaps...",
+					"055": "loading very slowly...",
+					"056": "taking a really long time...",
+					"057": "brewing adventure...",
+					"058": "正在打磨巨石...",
+					"059": "正在為濃湯加料...",
+					"060": "正在安排商人...",
+					"061": "正在挖掘骨頭...",
+					"062": "正在撫平絲綢...",
+					"063": "正在前往遠東之地..."
+				},
+				"tips": {
+					"100": "強化草藥師坩堝可以完全取代舊坩堝的所有功能，並讓你製作進階治療物品與強化藥劑。",
+					"101": "磚砌烤爐與烹飪鍋可以完全取代舊廚具的所有功能，並讓你烹調最精緻的佳餚。",
+					"102": "水井若建在靠近水源的地方會蓋得更快。別忘了預留升級水井與使用絞盤的空間！",
+					"103": "點擊「建造」按鈕時按住 SHIFT 鍵，就能確保該建築所需的所有物品都排到製作佇列的最前面！",
+					"104": "別忘了製作並使用探索花圃與探索花盆，來發掘並解鎖草藥師栽培槽的新草藥種類。",
+					"105": "草藥可以在草藥師自己製作的草藥師栽培槽中栽種。每個王國一開始都會解鎖幾種草藥。",
+					"106": "在草藥師探索花圃中，務必先尋找「原生」植物。等你收集到基本的草藥後，再去尋找異域植物！",
+					"107": "你可以點擊哥布林營地中央的火坑，命令居民填平地形上的坑洞。記得先確認哥布林都已經清光了！",
+					"108": "巨盔蜥皮或吉拉硬皮可以直接當作皮革使用，不需要再加工！",
+					"109": "你可以點擊營火燉鍋（濃湯）來查看目前的烹煮階段，以及下一階段需要什麼食材。",
+					"110": "選取爐民後，點擊名字旁邊的資訊圖示即可展開他的頭銜清單，也能在那裡查看他的總聲望！",
+					"111": "在商業總覽中停用某個商人類別，該類別的商人就不會再前來造訪。",
+					"112": "商人會在早晨抵達，並在一天結束時離開。高城鎮資產與良好的貿易紀錄能吸引更多商人！",
+					"113": "使用一塊布料就能將櫃檯升級為商店櫃檯。擺放在上面的商品可供旅人或多人模式中的其他玩家購買。",
+					"114": "設置結帳櫃檯能使周圍十多格內所有售出物品的價值提升 +12%！",
+					"115": "光看籃子的外型就能辨別裡面裝的是哪種食材！每種食材都有獨特的籃子造型。",
+					"116": "對已選取爐民的名字按右鍵，即可更換他目前的頭銜。使用鎖定圖示可以固定該頭銜選擇！",
+					"117": "ACE 中有數十種實用又有趣的設定可以自訂。試著在設定選單的「遊戲玩法」底下查看吧！",
+					"118": "出現流星的夜晚雖然少見，卻可能帶來驚人的獎勵……擦亮你的雙眼（並豎起耳朵）注意看看吧！",
+					"119": "專屬商人是需要特定建築才會前來造訪的特殊商人。試著找出他們全部吧，有些商人會販售獨特的商品！",
+					"120": "較高的遊戲難度對招募新居民與吸引商人也有更高的門檻。相對地，在「和平」難度下要獲得新居民與商人會容易許多！",
+					"121": "採收墓穴遺跡能獲得石頭與木材等額外資源……前提是你能擊敗守護它的邪惡守衛！",
+					"122": "所有傷勢都有各自對應的類別與多階級的專用治療物品。任何階級都能使用，但低階藥品會需要多次治療才會痊癒！",
+					"123": "缺某種草藥嗎？需要額外的乾草或緊急糧食嗎？別忘了使用「採集工具」！只要在野外區域拖曳框選就能試試手氣。",
+					"124": "部分烘焙食品的麵團在烘烤前需要先發酵。使用「發酵桌」讓麵團發起來吧！",
+					"125": "大多數烹調好的食物比生食更耐放，但還是會腐壞！使用保冷箱或工程師的冰箱來避免浪費吧。",
+					"126": "不同的武器選擇會對敵人施加不同的負面效果。試著搭配多種武器類型，打造無堅不摧的隊伍吧！",
+					"127": "你可以對弓箭手使用「駐守位置」指令，在戰鬥時將他們部署在城牆或高塔等高處。只要記得確保他們有視線即可！",
+					"128": "將「採收工具」拖曳到睡蓮與睡蓮葉下方的湖床上，就能採收它們。",
+					"129": "永遠別拒絕給喀拉一塊骨頭。骨頭！",
+					"130": "許多物品（例如小型牧場草窩或儲液桶）都能懸掛在牆上放置，以便在建築藍圖中更有效地利用空間。",
+					"131": "木桶與補給架等部分容器可以從較低的位置拿取，讓你能將它們沿著牆面疊得更高。",
+					"132": "廚師可以用蔬菜或水果製作醃菜或果醬等醃漬食品。這些食材可用於許多食譜，而且能保存非常久。",
+					"133": "友善的陌生人經常會造訪你的城鎮，提供各種遊戲機制的提示與建議。在「和平」或「溫和」難度下，他們還會留下禮物！",
+					"134": "隨時留意天氣預報！事前準備至關重要，提前知道暴風雪或沙塵暴來襲會非常有幫助。",
+					"135": "有時天氣會在一天當中突然好轉……或轉壞。隨時查看目前的天氣資訊，做好萬全準備！",
+					"136": "牧師權杖不只是可靠的鈍擊武器：它們對付不死生物特別有效。",
+					"137": "像甜菜根或大蒜這類較常見的植物，能由草藥師製作出對應的農夫種子。",
+					"138": "爐民製作越多同類別的物品，就越容易做出高品質的作品。",
+					"139": "放牧的波優鳥、鴨子和鴕鳥有時會掉落可用的羽毛！不見得總是需要宰殺牠們來取毛！",
+					"140": "將滑鼠游標移到製作畫面右上角的標誌上，就能查看每條製作佇列的優先順序說明！",
+					"141": "在製作佇列中連按兩下現有的訂單即可進行編輯，讓你快速將其移至最前或最後、調整維持數量或切換佇列！",
+					"001": "為你的爐民提供床鋪，能讓他們睡得更好。",
+					"006": "放置物品或建築物之前，可以使用 < 與 > 鍵來旋轉方向。",
+					"007": "你的爐民在道路上移動得更快。",
+					"009": "坐著用餐有助於消化。為你的爐民製作桌子和椅子吧。",
+					"012": "資源和食物不會計入你的城鎮總資產。",
+					"013": "好奇心屬性會提高經驗值獲取量。",
+					"015": "物品的淨值就是它的出售價格。",
+					"016": "你可以使用隧道門來封住礦坑隧道入口。",
+					"018": "心智屬性高的開拓者很適合擔任工匠。",
+					"023": "你其實可以直接在山壁側面看到礦脈。",
+					"025": "擊敗哥布林酋長後，你可以將綿羊「藍鈴」收為己有。",
+					"026": "你的爐民不喜歡待在狹窄的空間裡太久。",
+					"027": "只要圍欄裡有至少 2 隻相同的牲畜，牠們就能繁殖。",
+					"028": "放置建築藍圖前，可使用「shift + ,」將地基下沉。",
+					"000": "工人在挖掘時可以自動架設梯子！ACE 的專屬設定中可切換自動造梯功能，預設為開啟。",
+					"002": "在牧場周圍建造圍欄以確保放牧的動物不會亂跑，別忘了也蓋個遮蔽棚和放飼料的食槽！",
+					"003": "堆料區雖然可以設定存放特定種類的物品，但效率非常低。盡快改用木箱、儲物箱與其他容器吧！",
+					"004": "You can farm certain crops like silkweed or cotton for a steady supply of thread fiber.",
+					"005": "吃飽喝足的城鎮就是快樂的城鎮。如果還有高品質的飲品，爐民們會更開心！",
+					"008": "The weaver can craft weather-specific clothing or new uniforms that increases the effectiveness of your workers.",
+					"010": "Shepherds will automatically find the first two animals to start a pasture.",
+					"011": "如果想提高城鎮總資產，試著將物品賣給商人換取金幣。有些商人會以更高價格收購特定物品，記得隨時留意！",
+					"014": "高品質物品的價值與吸引力都比普通品質的版本更高。",
+					"017": "Don't want your hearthlings to leave town? The Engineer can make locks for doors.",
+					"019": "將補給容器放在靠近工作區的地方，能讓爐民更輕鬆地拿取食物與建築資源等物品。",
+					"020": "Trappers can set traps anywhere, but wilder areas with vegetation and no signs of civilization will always be better.",
+					"021": "你可以在居民面板中停用戰鬥單位的職業，讓他們暫時放下戰鬥，幫忙搬運等簡單工作。",
+					"022": "Mining dirt will occasionally yield clay, stone, and rarities like bones.",
+					"024": "Need a starting food source? Look for fruit bushes or edible fungi and move them closer to you!",
+					"029": "Pasture animals will always go for pasture beds when the weather is bad for them. Place these under a roof to protect them!",
 					"030": "With a feeding manger you can make sure your pasture animals always have enough fodder available to them.",
 					"031": "Pets will try to sleep on the pet bed that is closest to their owner's bed. Keep a food bowl nearby for even more comfort.",
 					"032": "Fodder is enough to keep an animal healthy but only specific foods will increase the quality of animal products.",
@@ -105,41 +183,75 @@
 					"094": "Sleeping is important! Make sure to provide comfortable bedrooms and personally assigned beds for your hearthlings.",
 					"095": "Dreaming of sheep rave parties? Click on your hearthlings while they're sleeping to see if they're having good or bad dreams...",
 					"096": "Fruit and nut trees take a long time to mature but will bear their produce even when small. The longer they grow, the better their yield will be.",
-					"097": "If starting during the Autumn, look around. There might be some extra food sources like nut trees before the winter!"
-            }
-         }
+					"097": "If starting during the Autumn, look around. There might be some extra food sources like nut trees before the winter!",
+					"098": "點擊製作畫面右上角的工坊標誌，可以個別暫停任一條工匠製作佇列。",
+					"099": "製作好的草編蜂箱需要放入捕獲的蜜蜂才能運作。多砍幾棵樹，說不定就能找到一兩個蜂巢！"
+				}
+			},
+			"select_roster": {
+				"reembark_button": "重新啟程"
+			}
 		}
-   },
-   "entities": {
-      "crops": {
-         "carrot_crop": {
-            "growth_stage": {
-               "000": {
-                  "description": "An unrealized carrot."
-               }
-            }
-         },
-         "pumpkin_crop": {
-            "growth_stage": {
-               "000": {
-                  "description": "An unrealized pumpkin."
-               }
-            }
-         },
-         "watermelon_crop": {
-            "growth_stage": {
-               "000": {
-                  "description": "An unrealized watermelon."
-               }
-            }
-         },
-         "turnip_crop": {
-            "growth_stage": {
-               "000": {
-                  "description": "An unrealized turnip."
-               }
-            }
-         }
-      }
-   }
+	},
+	"data": {
+		"gm": {
+			"campaigns": {
+				"trader": {
+					"returning_collector_encounter": {
+						"waiting_text": "探險家將在 [str(i18n_data.hour_counter)] [str(i18n_data.period)]後回來，只要你為他們準備好 <strong>[str(i18n_data.want_number)] [str(i18n_data.want_item)] <span class='numCached'>([str(i18n_data.req_1.quantity)])</span></strong><img class='questItemsCached [str(i18n_data.req_1.items_cached_class)]'/>，就會給你 <strong>[str(i18n_data.reward_number)] [str(i18n_data.reward_item)]</strong>！"
+					},
+					"returning_trader_encounter": {
+						"waiting_text": "商人將在 [str(i18n_data.hour_counter)] [str(i18n_data.period)]後回來，只要你為他準備好 <strong>[str(i18n_data.want_number)] [str(i18n_data.want_item)] <span class='numCached'>([str(i18n_data.req_1.quantity)])</span></strong><img class='questItemsCached [str(i18n_data.req_1.items_cached_class)]'/>，就會給你 <strong>[str(i18n_data.reward_number)] [str(i18n_data.reward_item)]</strong>！"
+					},
+					"returning_crop_trader_encounter": {
+						"waiting_text": "商人將在 [str(i18n_data.hour_counter)] [str(i18n_data.period)]後回來，只要你為他準備好 <strong>[str(i18n_data.want_number)] [str(i18n_data.want_item)] <span class='numCached'>([str(i18n_data.req_1.quantity)])</span></strong><img class='questItemsCached [str(i18n_data.req_1.items_cached_class)]'/>，就會給你 [str(i18n_data.reward_item)]！"
+					}
+				}
+			}
+		},
+		"hotkeys": {
+			"keys": {
+				"build_visdown": {
+					"display_name": "降低建築視野層級"
+				}
+			}
+		}
+	},
+	"entities": {
+		"crops": {
+			"carrot_crop": {
+				"growth_stage": {
+					"000": {
+						"description": "An unrealized carrot."
+					}
+				}
+			},
+			"pumpkin_crop": {
+				"growth_stage": {
+					"000": {
+						"description": "An unrealized pumpkin."
+					}
+				}
+			},
+			"watermelon_crop": {
+				"growth_stage": {
+					"000": {
+						"description": "An unrealized watermelon."
+					}
+				}
+			},
+			"turnip_crop": {
+				"growth_stage": {
+					"000": {
+						"description": "An unrealized turnip."
+					}
+				}
+			}
+		},
+		"gizmos": {
+			"charging_pedestal": {
+				"charging_display_name": "[str(self.stonehearth:unit_info.custom_name)] [[str(self.stonehearth:unit_info.custom_data.percent_charge)]%]"
+			}
+		}
+	}
 }

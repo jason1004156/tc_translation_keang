@@ -1,0 +1,42 @@
+{
+	"ui": {
+		"game": {
+			"whats_stuck": {
+				"title": "什麼卡住了？",
+				"tab": {
+					"citizens": "爐民",
+					"items": "物品",
+					"enemies": "敵人",
+					"buildings": "建築（即將推出！）"
+				},
+				"no_hearth": {
+					"name": "找不到你的城鎮爐火",
+					"description": "請確認城鎮的爐火已放置在世界中的某處。系統會透過判斷爐民是否能找到前往城鎮爐火的可行路徑，來判定他們是否卡住。"
+				},
+				"citizens_list_headers": {
+					"name": "名稱",
+					"time": "卡住時間"
+				},
+				"items_list_headers": {
+					"name": "名稱",
+					"time": "無法入庫時間"
+				},
+				"buildings_list_headers": {
+					"name": "名稱",
+					"time": "卡住時間"
+				},
+				"enemies_list_headers": {
+					"name": "名稱",
+					"kingdom": "王國",
+					"time": "卡住時間"
+				}
+			},
+			"menu": {
+				"whats_stuck_manager": {
+					"display_name": "什麼卡住了？",
+					"description": "如果城鎮裡有爐民或其他東西卡住了，你會在這裡收到通知！"
+				}
+			}
+		}
+	}
+}

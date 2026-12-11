@@ -37,12 +37,6 @@
 				"jobs": "任務",
 				"ui": "使用者介面與視覺效果"
 			},
-			"resources": {
-				"title": "資源",
-				"wood": "新增木材",
-				"stone": "新增石頭",
-				"clay": "新增黏土"
-			},
 			"remove": {
 				"title": "從地圖上移除所有物品",
 				"trees": "樹木",
@@ -59,11 +53,30 @@
 				"unload_manifest": "重設清單"
 			},
 			"data": {
+				"building": {
+					"header": "建築",
+					"insta_build": {
+						"title": "瞬間建造",
+						"description": "立即完成所選的建築藍圖。"
+					},
+					"insta_mine": {
+						"title": "瞬間採礦",
+						"description": "立即完成所選的採礦區域。"
+					}
+				},
 				"calendar": {
 					"header": "行事曆",
 					"time": {
 						"title": "時間",
 						"description": "設定當前時間。"
+					},
+					"day": {
+						"title": "天",
+						"description": "時間推進一天。"
+					},
+					"month": {
+						"title": "月",
+						"description": "時間推進一個月。"
 					},
 					"weather": {
 						"title": "天氣",
@@ -85,6 +98,10 @@
 			"entities": {
 				"citizens": {
 					"header": "居民",
+					"random_appearance": {
+						"title": "外觀",
+						"description": "隨機變更居民外觀。"
+					},
 					"attributes": {
 						"title": "屬性",
 						"description": "設定所選居民的心智、身體和精神。"
@@ -102,8 +119,19 @@
 						"description": "使所選實體成為您城鎮的合法居民。對於NPC或怪物很有用。"
 					}
 				},
+				"effects": {
+					"header": "特效",
+					"particles": {
+						"title": "粒子特效",
+						"description": "在所選實體上播放此粒子特效。"
+					}
+				},
 				"manipulation": {
 					"header": "操作",
+					"ai": {
+						"title": "停止 AI",
+						"description": "關閉所選單位的 AI。動畫與特效仍會繼續運作。"
+					},
 					"teleport": {
 						"title": "傳送",
 						"description": "允許您選擇所選實體的新位置。"
@@ -140,6 +168,17 @@
 					"traveler": {
 						"title": "旅行者",
 						"description": "召喚一個旅行者來到您的城鎮。"
+					}
+				},
+				"resources": {
+					"header": "資源",
+					"building_resources": {
+						"title": "建築資源",
+						"description": "生成該建築資源。"
+					},
+					"other_resources": {
+						"title": "其他資源",
+						"description": "生成該資源類型。"
 					}
 				}
 			},
@@ -213,6 +252,12 @@
 						"description": "暫時隱藏樹木和其他自然實體。"
 					}
 				}
+			},
+			"resources": {
+				"title": "資源",
+				"wood": "新增木材",
+				"stone": "新增石頭",
+				"clay": "新增黏土"
 			}
 		}
 	}

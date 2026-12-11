@@ -1,0 +1,659 @@
+{
+	"data": {
+		"commands": {
+			"apply_next_skin": {
+				"display_name": "更換物品外觀",
+				"description": "切換至物品的下一個可用外觀。",
+				"disabled_description": "目前無法更換物品外觀。"
+			}
+		}
+	},
+	"entities": {
+		"construction": {
+			"clay_door": {
+				"display_name": "黏土門",
+				"description": "這大概是有史以來設計得最基礎的黏土門了。",
+				"flavor": "「我們最近才發現，這種門其實可以重新漆成別的顏色。」——安柏．伊斯坎德，《應用詩學的債》"
+			},
+			"clay_latticed_door": {
+				"display_name": "黏土格柵門",
+				"description": "能讓爐民、空氣，還有蟲子一起進來……",
+				"flavor": "……其實直接列出它「擋得住」什麼還比較省事。"
+			},
+			"clay_latticed_window_frame_large": {
+				"display_name": "大型黏土格柵窗框",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "能讓所有沙漠微風吹進來，只有體型較小的蟲子會漏進來。"
+			},
+			"clay_latticed_window_frame_small": {
+				"display_name": "黏土格柵窗框",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "「涼爽、高挑，而且不會飛進蟲子！」——實用主義者 艾琳"
+			},
+			"clay_latticed_window_frame_tall": {
+				"display_name": "高挑黏土格柵窗框",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "讓沙漠的風吹進來，但把蟲子擋在外面！"
+			},
+			"clay_latticed_window_frame_wide": {
+				"display_name": "寬版黏土格柵窗框",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "「涼爽、寬敞，而且不會飛進蟲子！」——另一位實用主義者 莎札"
+			},
+			"clay_latticed_window_large": {
+				"display_name": "大型黏土格柵窗",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "尺寸更大的款式。"
+			},
+			"clay_latticed_window_small": {
+				"display_name": "黏土格柵窗",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "空氣進得來，蟲子進不來，但採光不太好。"
+			},
+			"clay_latticed_window_tall": {
+				"display_name": "高挑黏土格柵窗",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "「涼爽、高挑，而且不會飛進蟲子！」——實用主義者 艾琳"
+			},
+			"clay_latticed_window_wide": {
+				"display_name": "寬版黏土格柵窗",
+				"description": "格柵黏土窗戶能阻擋小動物與拋射物穿過。",
+				"flavor": "「涼爽、寬敞，而且不會飛進蟲子！」——另一位實用主義者 莎札"
+			},
+			"clay_window_frame_large": {
+				"display_name": "大型黏土窗框",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "讓所有沙漠氣流暢通無阻。沙塵暴來襲時不建議使用。"
+			},
+			"clay_window_frame_small": {
+				"display_name": "黏土窗框",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "讓柔和的沙漠微風拂過室內。"
+			},
+			"clay_window_frame_tall": {
+				"display_name": "高挑黏土窗框",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "「窗台可以放涼一個超高的派」——實用主義者 艾琳"
+			},
+			"clay_window_frame_wide": {
+				"display_name": "寬版黏土窗框",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "「窗台可以放涼一個超寬的派」——另一位實用主義者 莎札"
+			},
+			"clay_window_large": {
+				"display_name": "大型黏土窗",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "獲得應用模稜兩可教團的官方認可。"
+			},
+			"clay_window_small": {
+				"display_name": "黏土窗",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "還有點可愛呢。"
+			},
+			"clay_window_tall": {
+				"display_name": "高挑黏土窗",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "依然能讓柔和的沙漠微風吹進屋內。"
+			},
+			"clay_window_wide": {
+				"display_name": "寬版黏土窗",
+				"description": "沒有格柵的黏土窗戶會讓小動物與拋射物穿過。",
+				"flavor": "專為讓你欣賞更多沙地而設計。"
+			},
+			"cobblestone_window": {
+				"display_name": "鵝卵石窗",
+				"description": "這扇原始的窗戶會讓小動物與拋射物穿過。",
+				"flavor": "帶點尼安德塔人的原始氣息。"
+			},
+			"cobblestone_window_large": {
+				"display_name": "大型鵝卵石窗",
+				"description": "這扇原始的窗戶會讓小動物與拋射物穿過。",
+				"flavor": "更寬廣的視野，更遠大的志向！"
+			},
+			"cobblestone_window_tall": {
+				"display_name": "高挑鵝卵石窗",
+				"description": "這扇原始的窗戶會讓小動物與拋射物穿過。",
+				"flavor": "增加的高度為你的洞穴增添了一抹優雅。"
+			},
+			"cobblestone_window_wide": {
+				"display_name": "寬版鵝卵石窗",
+				"description": "這扇原始的窗戶會讓小動物與拋射物穿過。",
+				"flavor": "窗外那是恐龍嗎？"
+			},
+			"iron_double_door": {
+				"display_name": "包鐵雙開門",
+				"description": "比木門或石門更加堅固。"
+			},
+			"iron_window": {
+				"display_name": "鐵窗",
+				"description": "難以破壞，就代表難以闖入！",
+				"flavor": "若受囚的心靈不知身在牢獄之中，便是在謬誤裡苟活。"
+			},
+			"iron_window_large": {
+				"display_name": "大型鐵窗",
+				"description": "學校、兵營、醫院，全都酷似監獄。",
+				"flavor": "《基督山恩仇記》？我們也該把它歸類在「教育類」，不是嗎？"
+			},
+			"iron_window_tall": {
+				"display_name": "高挑鐵窗",
+				"description": "無論是不見天日的地牢，抑或堅固的鐵鏈，皆無法囚禁堅毅的靈魂。",
+				"flavor": "然而厭倦了世間牢籠的生命，從不缺乏自行解脫的力量。"
+			},
+			"iron_window_wide": {
+				"display_name": "寬版鐵窗",
+				"description": "石牆築不成牢獄，鐵欄亦鎖不住人心。",
+				"flavor": "純潔而寧靜的心靈，會將此處視作隱修之所。"
+			},
+			"iron_wooden_door": {
+				"display_name": "鐵框木門",
+				"description": "比木門或石門更加堅固。",
+				"flavor": "打造氣派地牢的必備之物。"
+			},
+			"iron_wooden_double_door": {
+				"display_name": "鐵框雙開木門",
+				"description": "比木製或石製雙開門更加堅固。",
+				"flavor": "專為不怎麼友善的訪客設計。"
+			},
+			"ornate_wooden_door_window": {
+				"display_name": "華麗帶窗木門",
+				"description": "保有幾分隱私，又不全然封閉。",
+				"flavor": "僅限友善的訪客使用。"
+			},
+			"ornate_wooden_double_door_window": {
+				"display_name": "華麗帶窗雙開木門",
+				"description": "保有幾分隱私，又不全然封閉。",
+				"flavor": "僅限友善的訪客使用。"
+			},
+			"stone_window": {
+				"display_name": "石窗",
+				"description": "與石製窗框不同，石窗能阻擋小動物與拋射物穿過。"
+			},
+			"stone_window_frame": {
+				"description": "石製窗框會讓小動物與拋射物穿過。"
+			},
+			"stone_window_frame_large": {
+				"display_name": "大型石製窗框",
+				"description": "石製窗框會讓小動物與拋射物穿過。",
+				"flavor": "更寬廣的視野，更遠大的志向！"
+			},
+			"stone_window_frame_tall": {
+				"description": "石製窗框會讓小動物與拋射物穿過。"
+			},
+			"stone_window_frame_wide": {
+				"description": "石製窗框會讓小動物與拋射物穿過。"
+			},
+			"stone_window_large": {
+				"display_name": "大型石窗",
+				"description": "與石製窗框不同，石窗能阻擋小動物與拋射物穿過。",
+				"flavor": "更寬廣的視野……隔著鐵欄。"
+			},
+			"stone_window_tall": {
+				"display_name": "高挑石窗",
+				"description": "與石製窗框不同，石窗能阻擋小動物與拋射物穿過。",
+				"flavor": "讓光線照進地牢之中。"
+			},
+			"stone_window_wide": {
+				"display_name": "寬版石窗",
+				"description": "與石製窗框不同，石窗能阻擋小動物與拋射物穿過。",
+				"flavor": "全景景觀。隔著鐵欄。"
+			},
+			"stone_wooden_door": {
+				"display_name": "石框木門",
+				"description": "堅固耐用，經久不衰！"
+			},
+			"stone_wooden_door_2": {
+				"display_name": "強化石框木門",
+				"description": "比一般的門更加堅固。",
+				"flavor": "這個花樣，是我從方塊人那裡學來的。"
+			},
+			"stone_wooden_double_door": {
+				"display_name": "石框雙開木門",
+				"description": "一扇更氣派的大門，令人印象深刻。",
+				"flavor": "有些人就是喜歡隆重登場……每天都是。"
+			},
+			"stone_wooden_tunnel_door": {
+				"display_name": "石框坑道門",
+				"description": "適合用來封閉礦坑隧道。"
+			},
+			"wooden_window": {
+				"display_name": "木窗",
+				"description": "與木製窗框不同，木窗能阻擋小動物與拋射物穿過。",
+				"flavor": "窗框的兩側垂直構件稱為窗挺（montants）或邊框柱。"
+			},
+			"wooden_window_frame": {
+				"description": "木製窗框會讓小動物與拋射物穿過。"
+			},
+			"wooden_window_frame_large": {
+				"display_name": "大型木製窗框",
+				"description": "木製窗框會讓小動物與拋射物穿過。",
+				"flavor": "整個窗框可稱為裝飾窗框（chambranle）或門窗線腳（antepagmentum）。"
+			},
+			"wooden_window_frame_tall": {
+				"description": "木製窗框會讓小動物與拋射物穿過。"
+			},
+			"wooden_window_frame_wide": {
+				"description": "木製窗框會讓小動物與拋射物穿過。"
+			},
+			"wooden_window_large": {
+				"display_name": "大型木窗",
+				"description": "與木製窗框不同，木窗能阻擋小動物與拋射物穿過。",
+				"flavor": "更寬廣的視野，更遠大的志向！"
+			},
+			"wooden_window_tall": {
+				"display_name": "高挑木窗",
+				"description": "與木製窗框不同，木窗能阻擋小動物與拋射物穿過。",
+				"flavor": "分隔窗戶的垂直構件稱為窗欞（mullion）。"
+			},
+			"wooden_window_wide": {
+				"display_name": "寬版木窗",
+				"description": "與木製窗框不同，木窗能阻擋小動物與拋射物穿過。",
+				"flavor": "窗戶頂部的橫向構件稱為上橫框（traverse）或楣框（supercilium）。"
+			},
+			"wooden_tiny_window_frame": {
+				"display_name": "迷你木窗",
+				"recipe_name": "迷你木窗 (x4)",
+				"description": "迷你窗戶尺寸太小，小動物與拋射物都無法穿過。",
+				"flavor": "窗框的兩側垂直構件稱為窗挺（montants）或邊框柱。"
+			},
+			"wooden_tiny_window_frame_tall": {
+				"display_name": "迷你高挑木窗",
+				"recipe_name": "迷你高挑木窗 (x2)",
+				"description": "迷你窗戶尺寸太小，小動物與拋射物都無法穿過。",
+				"flavor": "因此，迷你高挑木窗無法當作真正的射箭口使用。"
+			},
+			"wooden_tiny_window_frame_wide": {
+				"display_name": "迷你寬版木窗",
+				"recipe_name": "迷你寬版木窗 (x2)",
+				"description": "迷你窗戶尺寸太小，小動物與拋射物都無法穿過。",
+				"flavor": "基於遊戲內的物理機制，它們同時也能阻擋液體流動。"
+			}
+		},
+		"containers": {
+			"amphora_dyed": {
+				"display_name": "染色陶瓷雙耳瓶"
+			},
+			"input_bin_clay_dyed": {
+				"display_name": "染色陶瓷補料盆"
+			},
+			"input_bin_stone": {
+				"display_name": "石製補料箱",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_bin_wood": {
+				"display_name": "木製補料箱",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_bin_woven_padded": {
+				"display_name": "襯墊編織補料籃"
+			},
+			"input_corner_ground_clay": {
+				"display_name": "陶瓷轉角補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_corner_ground_clay_dyed": {
+				"display_name": "染色陶瓷轉角補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_corner_ground_wood": {
+				"display_name": "木製轉角補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_ground_clay": {
+				"display_name": "陶瓷補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_ground_clay_dyed": {
+				"display_name": "染色陶瓷補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_ground_iron": {
+				"display_name": "鐵框補料架",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_wall_clay": {
+				"display_name": "陶瓷壁掛補料架",
+				"description": "務必放在伸手可及的高度！",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_wall_clay_dyed": {
+				"display_name": "染色陶瓷壁掛補料架",
+				"description": "務必放在伸手可及的高度！",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_shelf_wall_iron": {
+				"display_name": "鐵釘壁掛補料架",
+				"description": "務必放在伸手可及的高度！",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_table_ground_clay_dyed": {
+				"display_name": "染色陶瓷補料桌",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"input_table_ground_wood": {
+				"display_name": "木製補料桌",
+				"description": "可存放任何資源的多用途容器，方便隨時為工匠補充材料。",
+				"flavor": "想想當爐民齊心協力時，我們能成就什麼大事！"
+			},
+			"iron_chest": {
+				"display_name": "鐵箍儲物箱",
+				"description": "可安全存放最多 64 件物品。",
+				"flavor": ""
+			},
+			"output_box_clay_dyed": {
+				"display_name": "染色黏土成品展示架",
+				"description": "用來暫存剛製作完成的成品。",
+				"flavor": "工匠最喜歡炫耀自己的作品了！"
+			},
+			"output_box_iron": {
+				"display_name": "鐵框成品展示架",
+				"description": "用來暫存剛製作完成的成品。",
+				"flavor": "工匠最喜歡炫耀自己的作品了！"
+			},
+			"pet_food_bowl_clay_dyed": {
+				"display_name": "染色黏土寵物食盆"
+			}
+		},
+		"decoration": {
+			"banner_wall_standard": {
+				"display_name": "壁掛軍旗",
+				"description": "掛上這面旗幟，展現城鎮的榮耀。",
+				"flavor": "建議對「高標準」有所要求者使用。"
+			},
+			"fur_rug_small": {
+				"display_name": "小型毛皮地毯",
+				"description": "以動物毛皮製成。"
+			},
+			"golden_clay_wall_planter_large": {
+				"display_name": "長型黏土花槽",
+				"description": "為牆面增添生氣",
+				"stonehearth_ace": {
+					"display_name": "寬版黏土花槽",
+					"description": "裝飾性花槽。內含夾竹桃，但也可選擇種植其他草藥。"
+				}
+			},
+			"ornate_throw_rug_small": {
+				"display_name": "小型華麗地毯",
+				"description": "編織出一張華美且花紋精緻的地毯。",
+				"flavor": "踩上去都會讓你覺得有點過意不去。"
+			},
+			"potted_cactus_large": {
+				"display_name": "盆栽仙人掌",
+				"description": "小心，它們還是很刺手。",
+				"stonehearth_ace": {
+					"display_name": "寬版黏土花槽",
+					"description": "裝飾性花槽。內含仙人掌，但也可選擇種植其他草藥。"
+				}
+			},
+			"throw_rug_small": {
+				"display_name": "小型地毯",
+				"description": "點亮那片積灰的舊地板。",
+				"flavor": "美得讓人捨不得踩上去。"
+			},
+			"window_box_brightbell_large": {
+				"display_name": "長型光鈴花盆",
+				"description": "給植物一個更寬敞的家。",
+				"stonehearth_ace": {
+					"display_name": "寬版木製花槽",
+					"description": "裝飾性花槽。內含光鈴花，但也可選擇種植其他草藥。"
+				}
+			},
+			"window_box_carved_violet": {
+				"display_name": "雕花紫羅蘭花盆",
+				"description": "給可愛花朵一個整潔的家。",
+				"stonehearth_ace": {
+					"display_name": "雕花石製花槽",
+					"description": "裝飾性花槽。內含紫羅蘭，但也可選擇種植其他草藥。"
+				}
+			},
+			"window_box_frostsnap_large": {
+				"display_name": "長型霜寒花盆",
+				"description": "給植物一個更寬敞的家。",
+				"stonehearth_ace": {
+					"display_name": "寬版木製花槽",
+					"description": "裝飾性花槽。內含霜寒花，但也可選擇種植其他草藥。"
+				}
+			},
+			"window_box_stone_snow_poppy": {
+				"display_name": "雪罌花盆",
+				"description": "給可愛花朵一個整潔的家。",
+				"stonehearth_ace": {
+					"display_name": "石製窗台花槽",
+					"description": "裝飾性花槽。內含雪罌花，但也可選擇種植其他草藥。"
+				}
+			},
+			"window_box_stone_snow_poppy_large": {
+				"display_name": "長型雪罌花盆",
+				"description": "給可愛花朵一個更寬敞的家。",
+				"stonehearth_ace": {
+					"display_name": "寬版石製花槽",
+					"description": "裝飾性花槽。內含雪罌花，但也可選擇種植其他草藥。"
+				}
+			},
+			"window_box_stone_violet_large": {
+				"display_name": "長型紫羅蘭花盆",
+				"description": "給可愛花朵一個更寬敞的家。",
+				"stonehearth_ace": {
+					"display_name": "寬版石製花槽",
+					"description": "裝飾性花槽。內含紫羅蘭，但也可選擇種植其他草藥。"
+				}
+			}
+		},
+		"furniture": {
+			"comfy_arch_backed_chair": {
+				"display_name": "舒適教堂拱背椅",
+				"description": "以防你跪禱到精疲力竭。",
+				"flavor": "適合沒那麼狂熱的信徒。"
+			},
+			"comfy_stone_chair": {
+				"display_name": "舒適石椅",
+				"description": "出乎意料地並不難坐。",
+				"flavor": "「天哪！我到底坐在什麼東西上面？」——格蘭瑟姆老伯爵夫人 維奧莉特．克勞利"
+			},
+			"comfy_stool": {
+				"display_name": "舒適木凳",
+				"description": "身體傾斜過頭可能會引發重力問題。",
+				"flavor": "有了軟墊，日子好過多了。"
+			},
+			"iron_bed": {
+				"display_name": "鐵框床",
+				"description": "這張床確實是可以睡的。",
+				"flavor": "而且它不會咬人！"
+			},
+			"iron_chair": {
+				"display_name": "鐵架椅",
+				"description": "可能不是最舒服的椅子。"
+			},
+			"iron_comfy_bed": {
+				"display_name": "舒適鐵框床",
+				"description": "結實又舒適，小睡片刻的絕佳選擇。",
+				"flavor": "以金屬製品來說，這張床相當柔軟。"
+			},
+			"iron_desk": {
+				"display_name": "鐵箍書桌",
+				"description": "精巧可愛的工作桌，配有穩固的底座。"
+			},
+			"ornate_arch_backed_chair": {
+				"display_name": "華麗教堂拱背椅",
+				"description": "這些黃金難道是從什一奉獻來的嗎？",
+				"flavor": "豐饒教會可能會要求物歸原主。"
+			},
+			"ornate_comfy_arch_backed_chair": {
+				"display_name": "華麗舒適教堂拱背椅",
+				"description": "比孩童的祈禱還要柔軟。",
+				"flavor": "對了，你有看見誰在這裡祈禱過嗎？"
+			},
+			"ornate_comfy_stool": {
+				"display_name": "華麗舒適木凳",
+				"description": "絕對稱不上質樸。",
+				"flavor": "坐著坐著你可能會直接睡著。"
+			},
+			"ornate_wooden_stool": {
+				"display_name": "華麗木凳",
+				"description": "這樣還算質樸嗎？",
+				"flavor": "如果你習慣了黃金，我想也算吧。"
+			},
+			"simple_wooden_stool": {
+				"display_name": "簡易木凳",
+				"description": "坐著進食時，食物效果提升 20%。",
+				"flavor": "如果你偏愛質樸的風格，這張很適合。"
+			}
+		}
+	},
+	"jobs": {
+		"carpenter": {
+			"recipes": {
+				"window_box_brightbell_large_recipe": {
+					"recipe_name": "大型光鈴花窗台花盆",
+					"description": "裝滿光鈴花的花盆，專為放置於寬版窗框下方而打造。",
+					"flavor": "一天一朵光鈴花，巨魔遠離我家！",
+					"stonehearth_ace": {
+						"recipe_name": "光鈴花寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附光鈴花，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				},
+				"window_box_frostsnap_large_recipe": {
+					"recipe_name": "大型霜寒花窗台花盆",
+					"description": "裝滿霜寒花的花盆，專為放置於寬版窗框下方而打造。",
+					"flavor": "文明居所的點睛之筆。",
+					"stonehearth_ace": {
+						"recipe_name": "霜寒花寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附霜寒花，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				}
+			}
+		},
+		"mason": {
+			"recipes": {
+				"window_box_carved_violet_recipe": {
+					"recipe_name": "雕花紫羅蘭花盆",
+					"description": "裝滿紫羅蘭的花盆，專為放置於窗框下方而打造。",
+					"flavor": "文明居所的點睛之筆。",
+					"stonehearth_ace": {
+						"recipe_name": "紫羅蘭雕花花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附紫羅蘭，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				},
+				"window_box_snow_poppy_large_recipe": {
+					"recipe_name": "大型雪罌花窗台花盆",
+					"description": "裝滿雪罌花的花盆，專為放置於寬版窗框下方而打造。",
+					"flavor": "一朵罌花總能點亮極地陰暗的早晨。",
+					"stonehearth_ace": {
+						"recipe_name": "雪罌花寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附雪罌花，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				},
+				"window_box_snow_poppy_recipe": {
+					"recipe_name": "雪罌花窗台花盆",
+					"description": "裝滿雪罌花的花盆，專為放置於窗框下方而打造。",
+					"flavor": "一朵罌花總能點亮極地陰暗的早晨。",
+					"stonehearth_ace": {
+						"recipe_name": "雪罌花窗台花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附雪罌花，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				},
+				"window_box_violet_large_recipe": {
+					"recipe_name": "大型紫羅蘭窗台花盆",
+					"description": "裝滿紫羅蘭的花盆，專為放置於寬版窗框下方而打造。",
+					"flavor": "文明居所的點睛之筆。",
+					"stonehearth_ace": {
+						"recipe_name": "紫羅蘭寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內附雪罌花，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				}
+			}
+		},
+		"potter": {
+			"recipes": {
+				"golden_clay_wall_planter_large_recipe": {
+					"recipe_name": "長型黏土花槽",
+					"description": "為牆面增添生氣",
+					"flavor": "水？土壤？種子？什麼時候需要那些東西了？——瑞亞奧秘侍僧",
+					"stonehearth_ace": {
+						"recipe_name": "夾竹桃寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內含夾竹桃，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				},
+				"potted_cactus_large_recipe": {
+					"recipe_name": "盆栽仙人掌",
+					"description": "小心，它們還是很刺手。",
+					"flavor": "仙人掌不就是吃素的刺蝟嗎？——還算聰明的潔西卡",
+					"stonehearth_ace": {
+						"recipe_name": "仙人掌寬版花槽",
+						"description": "可放置於窗框下方的裝飾性花槽。內含仙人掌，但也可選擇其他草藥並交由草藥師種植。"
+					}
+				}
+			}
+		},
+		"shared": {
+			"recipes": {
+				"building_parts_name": "建築構件",
+				"doors_name": "門",
+				"furniture_name": "家具",
+				"signage_decoration_name": "標牌與裝飾",
+				"windows_name": "窗戶"
+			}
+		},
+		"weaver": {
+			"recipes": {
+				"fur_rug_small_recipe": {
+					"recipe_name": "小型毛皮地毯",
+					"description": "使用多種動物毛皮縫製而成的溫暖舒適地毯。",
+					"flavor": "最適合夜晚在壁爐旁鋪設享用。"
+				}
+			}
+		}
+	},
+	"ui": {
+		"game": {
+			"item_palette": {
+				"skin_changer": {
+					"tip_description": "此物品擁有多種外觀，可在放置時或放置後更換："
+				}
+			},
+			"menu": {
+				"build_menu": {
+					"items": {
+						"place_item": {
+							"tip_bindings": {
+								"change_skin": "build:change_skin",
+								"left_binding": "build:rotate:left",
+								"right_binding": "build:rotate:right"
+							},
+							"tip_description": "使用 [str(left_binding)] 與 [str(right_binding)] 鍵旋轉。<br>使用 [str(change_skin)] 鍵更換外觀。"
+						}
+					}
+				},
+				"place_menu": {
+					"items": {
+						"place_item": {
+							"tip_bindings": {
+								"change_skin": "build:change_skin",
+								"left_binding": "build:rotate:left",
+								"right_binding": "build:rotate:right"
+							},
+							"tip_description": "使用 [str(left_binding)] 與 [str(right_binding)] 鍵旋轉。<br>使用 [str(change_skin)] 鍵更換外觀。"
+						}
+					}
+				}
+			}
+		},
+		"shell": {
+			"settings": {
+				"controls_tab": {
+					"key_binding_names": {
+						"change_skin": "更換外觀"
+					}
+				}
+			}
+		}
+	}
+}

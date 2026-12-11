@@ -1,0 +1,12 @@
+{
+	"jobs": {
+		"footman": {
+			"footman_buffs": {
+				"speed_buff": {
+					"display_name": "戰鬥衝刺",
+					"description": "靠近敵人時移動速度提升"
+				}
+			}
+		}
+	}
+}

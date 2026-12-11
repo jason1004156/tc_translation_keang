@@ -1,0 +1,429 @@
+// zh-TW Traditional Chinese UI & Typography Overrides
+// Consolidated from vanilla LESS overrides (excluding ACE-bundled rules)
+
+// bulletin_list.less
+#bulletinList {
+   table {
+      font-size: 16px;
+   }
+}
+
+// citizen_character_sheet.less
+#citizenCharacterSheet {
+   #header {
+      #healthDisplay {
+         .healthStatusDescription {
+            font-size: 16px;
+         }
+      }
+   }
+
+   .statsTable {
+      font-size: 18px;
+   }
+
+   #moraleSection {
+      #moodDescription {
+         .description {
+            margin: 12px 0px 0px 0px;
+         }
+      }
+   }
+
+   #thoughtsSection {
+      .thoughtDisplayName {
+         font-size: 16px;
+      }
+
+      .duration {
+         font-size: 16px;
+      }
+
+      .noThoughts {
+         font-size: 15px;
+      }
+   }
+}
+
+// citizens.less
+.citizensManager {
+   #tasksWorkersList {
+      .statTitle:first-child {
+         padding-left: 20px;
+      }
+
+      #tasksTitleName {
+         width: 165px;
+         margin-right: 20px;
+      }
+
+      #buttonsBar {
+         margin-top: 6px;
+         margin-right: 25px !important;
+
+         .suspendButton {
+            margin: 0px 5px 0px 5px;
+         }
+      }
+
+      .statTitle {
+         margin-left: 0px;
+
+         .statButton {
+            border-width: 6px 6px 6px 6px;
+         }
+
+         .statImg {
+            margin: -4px -2px -2px -2px;
+         }
+      }
+
+      .firstWorkOrderTitle {
+         padding-left: 0px;
+      }
+
+      .workOrderTitle {
+         margin-right: 8px !important;
+      }
+
+      .moodTitle {
+         margin-left: 8px;
+      }
+
+      #activityTitle {
+         margin-left: 15px;
+         margin-right: -5px;
+      }
+
+      #workingForTitle {
+         width: 106px;
+         margin-right: 0px;
+      }
+   }
+
+   table {
+      .statColumn {
+         width: 100px;
+      }
+
+      .activityColumn {
+         .activity {
+            font-size: 16px;
+         }
+      }
+
+      .workingForColumn {
+         .workingForPlayerName {
+            font-size: 16px;
+         }
+      }
+   }
+}
+
+// clock_widget.less
+#dateString {
+   font-size: 18px;
+}
+
+// gui.less
+.gui {
+   font-size: 18px;
+
+   h1 {
+      font-size: 24px;
+   }
+
+   h2 {
+      font-size: 20px;
+   }
+
+   label {
+      font-size: 18px;
+   }
+
+   .toolbar {
+      button {
+         font-size: 18px;
+      }
+   }
+
+   .window.dialog {
+      font-size: 18px;
+   }
+}
+
+.traitDescription {
+   .displayName {
+      font-size: 22px;
+   }
+
+   .description {
+      font-size: 18px;
+   }
+}
+
+// loadout_screen.less
+#loadoutScreen {
+   #selectedLoadout {
+      #selectedLoadoutHeader {
+         #selectedLoadoutDescription {
+            font-size: 20px;
+         }
+      }
+   }
+
+   .loadoutContentColumn {
+      width: 90px;
+   }
+
+   .loadoutContentName {
+      font-size: 18px;
+   }
+
+   #selectedLoadoutTooltip {
+      font-size: 18px;
+      top: 710px;
+   }
+}
+
+// red_alert.less
+#redAlert {
+   #inner {
+      .text {
+         font-size: 16px;
+         padding-top: 10px;
+      }
+   }
+}
+
+// select_game_story.less
+#selectGameStory {
+   .storyPicker {
+      font-size: 18px;
+
+      .pickerDiv {
+         .pickerInfo {
+            .name {
+               font-size: 22px;
+            }
+         }
+      }
+   }
+}
+
+// select_roster.less
+#selectRoster {
+   #citizens {
+      .roster {
+         .rosterEntry {
+            .stats {
+               .label {
+                  font-size: 16px;
+               }
+
+               #mind {
+                  left: 0px;
+               }
+
+               #body {
+                  left: 65px;
+               }
+
+               #spirit {
+                  left: 129px;
+               }
+            }
+         }
+      }
+   }
+
+   #customizePanel {
+      #randomize {
+         #rerollAppearanceDice {
+            width: 130px;
+         }
+
+         #randomizeText {
+            font-size: 20px;
+            top: 16px;
+         }
+      }
+
+      #customizeButtons {
+         .customizeLabel {
+            font-size: 18px;
+         }
+      }
+   }
+}
+
+// settings.less
+#settings {
+   .sliderDescription {
+      font-size: 16px;
+   }
+
+   #graphicsTab {
+      #gfxCardSetting {
+         font-size: 16px;
+
+         label {
+            font-size: 16px;
+         }
+      }
+   }
+
+   #controlsTab {
+      #resetToDefaults {
+         font-size: 16pt;
+      }
+
+      .bindingEntry {
+         button {
+            font-size: 14pt;
+         }
+      }
+   }
+}
+
+// show_team_workshop.less
+#craftingWindow {
+   #recipeList {
+      #recipeItems {
+         h3 {
+            font-size: 18px;
+         }
+      }
+   }
+
+   #requirementSection {
+      .requirementText {
+         font-size: 16px;
+      }
+   }
+
+   #details {
+      #description {
+         #usefulText {
+            line-height: 20px;
+            font-size: 18px;
+         }
+
+         #flavorText {
+            font-size: 16px;
+         }
+      }
+   }
+}
+
+#orderList {
+   .orderListItem {
+      .amountLabel {
+         font-size: 16px;
+      }
+   }
+}
+
+// title.less
+#titlescreen {
+   #controls {
+      #modsButton.aceActive {
+         width: 460px;
+      }
+
+      #aboutButton,
+      #settingsButton,
+      #exitButton {
+         width: 200px;
+      }
+   }
+}
+
+// tooltipster.less
+.tooltipster-default {
+   .tooltipster-content {
+      font-size: 16px;
+      line-height: 20px;
+
+      .detailedTooltip {
+         .tooltipTop {
+            .tooltipAdditionalInfo {
+               font-size: 18px;
+            }
+         }
+      }
+
+      .hotkey {
+         font-size: 18px;
+      }
+   }
+}
+
+// town.less
+#town {
+   #info {
+      #moraleBanner {
+         #townMoraleName {
+            font-size: 17px;
+         }
+      }
+   }
+
+   .logTitle {
+      color: #823400;
+      font-size: 20px;
+      font-weight: bold;
+   }
+}
+
+// unit_frame.less
+#unitFrame {
+   #info {
+      .inner {
+         .description,
+         .activity {
+            font-size: 18px;
+         }
+
+         #progressbar {
+            width: 200px;
+         }
+
+         #craftedByDiv {
+            top: 73px;
+            font-size: 15px;
+         }
+      }
+   }
+}
+
+// Handwritten signature font overrides (ChenYuluoyan 2.0 via BadScriptRegular)
+.scriptFont {
+   font-family: 'BadScriptRegular', 'AutourOneRegular';
+   font-weight: normal;
+}
+
+#promotionTree {
+   #citizenName {
+      font-family: 'BadScriptRegular', 'AutourOneRegular';
+      font-size: 48px;
+      font-weight: normal;
+      text-shadow: 0.6px 0.6px 0px rgba(0, 0, 0, 0.45);
+   }
+}
+
+#cityTierSuccessDialog {
+   .settlementName {
+      font-family: 'BadScriptRegular', 'AutourOneRegular';
+      font-size: 56px;
+      font-weight: normal;
+   }
+}
+
+#town {
+   .signature {
+      font-family: 'BadScriptRegular', 'AutourOneRegular';
+      font-size: 26px;
+      line-height: 28px;
+   }
+}
